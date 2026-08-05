@@ -10,7 +10,7 @@ export default function Drums() {
     const drum = drumsList.find((d) => d.key === key);
     if (!drum) return;
     //---- Play the audio -----
-    const audio = new Audio(`sounds/${drum.name}.mp3`);
+    const audio = new Audio(`/sounds/${drum.name}.mp3`);
     audio.play();
     //---- Make the button pressed --------
     setPressedKey(key);
