@@ -11,7 +11,7 @@ A simple drum kit application built with React as a practice project.
 
 ## Demo
 
-Live demo: https://drums-kit-siavashi.netlify.app/
+Live demo: https://siavashimrz.github.io/react_practice_drums_kit/
 
 ## Technologies
 
